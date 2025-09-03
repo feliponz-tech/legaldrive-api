@@ -1,0 +1,104 @@
+{
+    "articulos_reglamento": [
+        {
+            "articulo": 91,
+            "titulo": "Documentación exigible",
+            "contenido": "El policía puede solicitar: DNI, licencia, tarjeta de propiedad, SOAT, revisión técnica, permiso de lunas polarizadas.",
+            "categoria": "intervencion_policial"
+        },
+        {
+            "articulo": 299,
+            "titulo": "Medidas preventivas",
+            "contenido": "Retención del vehículo, remoción, internamiento, retención de licencia.",
+            "categoria": "medidas_preventivas"
+        },
+        {
+            "articulo": 327,
+            "titulo": "Procedimiento de papeletas",
+            "contenido": "El policía debe acercarse, explicar la infracción, solicitar firma y devolver documentos.",
+            "categoria": "intervencion_policial"
+        }
+    ],
+    "infracciones": [
+        {
+            "codigo": "M01",
+            "descripcion": "Conducir bajo efectos de alcohol y causar accidente",
+            "calificacion": "Muy Grave",
+            "multa_soles": 4300.0,
+            "puntos": 0,
+            "medida_preventiva": "Internamiento del vehículo y retención de licencia"
+        },
+        {
+            "codigo": "M03",
+            "descripcion": "Conducir sin licencia",
+            "calificacion": "Muy Grave",
+            "multa_soles": 2150.0,
+            "puntos": 0,
+            "medida_preventiva": "Internamiento del vehículo"
+        },
+        {
+            "codigo": "M20",
+            "descripcion": "No respetar límites de velocidad",
+            "calificacion": "Muy Grave",
+            "multa_soles": 774.0,
+            "puntos": 50,
+            "medida_preventiva": "Ninguna"
+        },
+        {
+            "codigo": "M28",
+            "descripcion": "Conducir sin SOAT vigente",
+            "calificacion": "Muy Grave",
+            "multa_soles": 516.0,
+            "puntos": 50,
+            "medida_preventiva": "Retención del vehículo"
+        },
+        {
+            "codigo": "G01",
+            "descripcion": "Adelantar en forma indebida",
+            "calificacion": "Grave",
+            "multa_soles": 344.0,
+            "puntos": 20,
+            "medida_preventiva": "Ninguna"
+        },
+        {
+            "codigo": "L02",
+            "descripcion": "Estacionar en zona para discapacitados",
+            "calificacion": "Leve",
+            "multa_soles": 215.0,
+            "puntos": 5,
+            "medida_preventiva": "Remoción del vehículo"
+        }
+    ],
+    "protocolos_intervencion": {
+        "motivos_validos": [
+            "Infracción de tránsito",
+            "Operativo policial",
+            "Fiscalización"
+        ],
+        "pasos": [
+            "Ordenar detener el vehículo",
+            "Acercarse a la ventana del conductor",
+            "Solicitar documentos",
+            "Indicar infracción detectada",
+            "Levantar papeleta",
+            "Solicitar firma",
+            "Devolver documentos"
+        ]
+    },
+    "derechos_conductor": [
+        "No está obligado a bajar del vehículo salvo sospecha de delito",
+        "Puede grabar la intervención",
+        "Puede exigir que los documentos estén a la vista",
+        "No está obligado a abrir el vehículo sin orden judicial o flagrancia",
+        "Tiene derecho a conocer el motivo de la intervención",
+        "Puede solicitar la identificación del agente policial"
+    ],
+    "documentos_obligatorios": [
+        "Licencia de conducir vigente",
+        "Tarjeta de propiedad del vehículo",
+        "SOAT vigente",
+        "Certificado de inspección técnica vehicular (CITV)",
+        "DNI",
+        "Permiso de lunas polarizadas (si aplica)"
+    ]
+}
